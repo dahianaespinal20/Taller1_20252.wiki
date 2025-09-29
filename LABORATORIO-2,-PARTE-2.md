@@ -1,4 +1,5 @@
-LABORATORIO 2 
+1. El enlace de su repositorio en GitHub (actualizado). Puede seguir usando el mismo repositorio 
+de Taller 1 o crear un crear un repositorio específicamente para Taller 2. 
 
 2. Una captura de pantalla con al menos 10 películas cargadas desde el dataset 
 (movies_initial.csv), donde todas las películas están en Cards de Bootstrap y se vean todos los 
