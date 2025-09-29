@@ -1,6 +1,8 @@
 1. El enlace de su repositorio en GitHub (actualizado). Puede seguir usando el mismo repositorio 
 de Taller 1 o crear un crear un repositorio específicamente para Taller 2. 
 
+https://github.com/dahianaespinal20/Taller1_20252
+
 2. Una captura de pantalla con al menos 10 películas cargadas desde el dataset 
 (movies_initial.csv), donde todas las películas están en Cards de Bootstrap y se vean todos los 
 atributos, incluyendo genre y year. La captura debe contener el navbar (con una imagen 
